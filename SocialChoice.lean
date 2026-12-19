@@ -162,6 +162,7 @@ import SocialChoice.Rules.Black.Monotonicity
 import SocialChoice.Rules.Black.InformationalBasis
 import SocialChoice.Rules.Black.Involvement
 import SocialChoice.Rules.Black.Independence
+import SocialChoice.Rules.Black.UniversalBottom
 import SocialChoice.Rules.Black.SubsetReinforcement
 import SocialChoice.Rules.Black.Reversal
 import SocialChoice.Rules.Black.Derived
